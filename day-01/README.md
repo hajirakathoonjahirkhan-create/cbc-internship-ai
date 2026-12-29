@@ -1,10 +1,10 @@
 # Day 1: Set up Python, Colab and GitHub
 
-What I built: ...
+What I built: Set up Python, Google Colab, and GitHub for Day 1 and ran hello.py.
 
-What it printed: ...
+What it printed: My name (Hajira Kathoon), today's date (2026-12-29), and Python version (3.13.18).
 
-What I learned: ...
+What I learned: How to run code in Colab, fix syntax errors, upload screenshots, and commit files to GitHub.
 
 ![output](output_day1.png)
 
