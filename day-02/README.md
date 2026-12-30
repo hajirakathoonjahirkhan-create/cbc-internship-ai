@@ -1,10 +1,10 @@
 # Day 2: Data with pandas
 
-What I built: ...
+What I built: A pandas data exploration script (`day-02/explore.py`) that loads `data/students.csv`.
 
-What it printed: ...
+What it printed: Shape `(200, 8)`, first 5 rows, 0 missing values, average score `60.7`, `144` of `200` passed, branch counts, and average score per branch.
 
-What I learned: ...
+What I learned: `MECH` has the most students (`51`) and `CSE` the fewest (`23`), yet `EEE` has the highest average score (`64.0`) while `ECE` is lowest (`57.6`), and `72%` (`144/200`) passed with zero missing values.
 
 ![output](output_day2.png)
 
