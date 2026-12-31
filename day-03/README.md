@@ -1,10 +1,10 @@
 # Day 3: Your first ML model
 
-What I built: ...
+What I built: A `DecisionTreeClassifier` script (`day-03/first_model.py`) trained on the Iris dataset with an 80/20 split (`random_state=42`).
 
-What it printed: ...
+What it printed: `Train rows: 120 | Test rows: 30`, `Accuracy: 100.0 %`, and `Flower [5.1, 3.5, 1.4, 0.2] is class 0 = setosa`.
 
-What I learned: ...
+What I learned: Changing `random_state` changes which rows land in train vs. test and how tree splits are seeded, so accuracy can stay the same or shift on small datasets like Iris (`150` rows).
 
 ![output](output_day3.png)
 
