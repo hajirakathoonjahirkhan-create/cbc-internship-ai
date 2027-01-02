@@ -1,10 +1,11 @@
 # Day 4: Is my model good? Evaluate it
 
-What I built: ...
+What I built:  Evaluated a decision tree classifier on the dataset using day-04/evaluate.py and inspected its confusion matrix and test metrics.
 
-What it printed: ...
+What it printed: [X%]; confusion matrix showed [all counts on the diagonal / off-diagonal errors in classes X -> Y].
 
-What I learned: ...
+What I learned: A model trained on only 15 rows lacks enough examples to cover feature variation and class boundaries, so it overfits and generalizes poorly on unseen test data.
+
 
 ![output](output_day4.png)
 
