@@ -1,10 +1,11 @@
 # Day 6: Spam or not? Text classification
 
-What I built: ...
+What I built: Built a spam vs. ham text classifier using TF-IDF vectorization and evaluated its predictions on sample messages.
 
-What it printed: ...
+What it printed: [Test accuracy/metrics, sample spam vs. not-spam predictions, and confusion matrix if shown].
 
-What I learned: ...
+What I learned: TF-IDF turns text into numerical features where rare, informative words carry more weight than common filler words, which helps separate spam cues from normal messages.
+
 
 ![output](output_day6.png)
 
