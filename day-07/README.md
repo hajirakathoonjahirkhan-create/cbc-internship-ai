@@ -1,10 +1,10 @@
 # Day 7: Ready-made AI with Hugging Face
 
-What I built: ...
+What I built: Used a pretrained Hugging Face pipeline to run NLP inference on sample text without training a model from scratch.
 
-What it printed: ...
+What it printed:  [Predicted labels/sentiment scores or generated outputs for the sample inputs].
 
-What I learned: ...
+What I learned: Pretrained models already encode patterns learned from millions of texts, allowing fast, accurate inference on new inputs with minimal setup.
 
 ![output](output_day7.png)
 
