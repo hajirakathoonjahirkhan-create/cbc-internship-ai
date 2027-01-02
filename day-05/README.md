@@ -1,10 +1,10 @@
 # Day 5: Save, load and explain your model
 
-What I built: ...
+What I built: Saved a trained model with joblib, reloaded it for inference, and inspected its explanations/feature importance.
 
-What it printed: ...
+What it printed:  [Saved model file path, reloaded prediction check, and top features/explanation output].
 
-What I learned: ...
+What I learned:  Persisting a trained model with joblib avoids retraining every run, and checking explanations/feature importance helps verify which inputs actually drive predictions.
 
 ![output](output_day5.png)
 
